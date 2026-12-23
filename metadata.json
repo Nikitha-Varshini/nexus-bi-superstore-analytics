@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS BI — Superstore Analytics Studio",
+  "description": "Enterprise Business Intelligence platform built on the public Superstore Sales dataset with interactive data cleaning, Excel analytics, live in-browser SQLite SQL Studio, cross-filtering KPI dashboards, and downloadable Task 1 & Task 2 internship deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
